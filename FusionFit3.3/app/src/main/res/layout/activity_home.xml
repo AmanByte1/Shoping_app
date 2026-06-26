@@ -1,0 +1,596 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- Header with User Info and Settings -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/secondary"
+        android:padding="16dp"
+        android:elevation="4dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome to FusionFit!"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF" />
+
+    <TextView
+                android:id="@+id/tvUserType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+                android:text="Customer"
+                android:textSize="14sp"
+                android:textColor="@color/surface"
+                android:background="@drawable/role_chip"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                android:paddingTop="2dp"
+                android:paddingBottom="2dp"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnProfile"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+            android:text="Profile"
+            android:textSize="12sp"
+            android:padding="8dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnLogout"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+            android:text="Logout"
+            android:textSize="12sp"
+            android:padding="8dp"
+            android:backgroundTint="#F44336"
+    android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+    <!-- Search Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/surface"
+        android:padding="12dp"
+        android:elevation="2dp">
+
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Search products..."
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnSearch"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+            android:text="Search"
+            android:textSize="12sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/primary"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+    <!-- Categories Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/surface"
+        android:padding="16dp"
+        android:layout_marginTop="8dp"
+        android:elevation="2dp">
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+            android:text="Categories"
+    android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCategoryMen"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Men's"
+                android:textSize="12sp"
+                android:padding="8dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnCategoryWomen"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Women's"
+                android:textSize="12sp"
+                android:padding="8dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnCategoryAccessories"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Accessories"
+                android:textSize="12sp"
+                android:padding="8dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="4dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Featured Products Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/surface"
+        android:padding="16dp"
+        android:layout_marginTop="8dp"
+        android:elevation="2dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Featured Products"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#333333" />
+
+            <Button
+                android:id="@+id/btnViewAll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View All"
+                android:textSize="12sp"
+                android:padding="4dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+        <!-- Product Grid -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_style"
+                    android:padding="8dp"
+                    android:layout_marginEnd="4dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Classic T-Shirt"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="#333333"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$24.99"
+                        android:textSize="14sp"
+                        android:textColor="@color/primary"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="4dp" />
+
+                    <Button
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Cart"
+                        android:textSize="10sp"
+                        android:padding="4dp"
+                        android:backgroundTint="@color/primary"
+                        android:textColor="#FFFFFF" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_style"
+                    android:padding="8dp"
+                    android:layout_marginStart="4dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Summer Dress"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="#333333"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$79.99"
+                        android:textSize="14sp"
+                        android:textColor="@color/primary"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="4dp" />
+
+                    <Button
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Cart"
+                        android:textSize="10sp"
+                        android:padding="4dp"
+                        android:backgroundTint="@color/primary"
+                        android:textColor="#FFFFFF" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_style"
+                    android:padding="8dp"
+                    android:layout_marginEnd="4dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Running Shoes"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="#333333"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$89.99"
+                        android:textSize="14sp"
+                        android:textColor="@color/primary"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="4dp" />
+
+                    <Button
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Cart"
+                        android:textSize="10sp"
+                        android:padding="4dp"
+                        android:backgroundTint="@color/primary"
+                        android:textColor="#FFFFFF" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:background="@drawable/card_style"
+                    android:padding="8dp"
+                    android:layout_marginStart="4dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sunglasses"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="#333333"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$29.99"
+                        android:textSize="14sp"
+                        android:textColor="@color/primary"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="4dp" />
+
+                    <Button
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Cart"
+                        android:textSize="10sp"
+                        android:padding="4dp"
+                        android:backgroundTint="@color/primary"
+                        android:textColor="#FFFFFF" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Quick Actions -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/surface"
+        android:padding="16dp"
+        android:layout_marginTop="8dp"
+        android:elevation="2dp">
+
+        <Button
+            android:id="@+id/btnProducts"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Browse All"
+            android:textSize="12sp"
+            android:padding="8dp"
+            android:backgroundTint="@color/primary"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnOrders"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="My Orders"
+            android:textSize="12sp"
+            android:padding="8dp"
+            android:backgroundTint="@color/primary"
+            android:textColor="#FFFFFF"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnCart"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Cart"
+            android:textSize="12sp"
+            android:padding="8dp"
+            android:backgroundTint="@color/primary"
+            android:textColor="#FFFFFF"
+            android:layout_marginStart="4dp" />
+
+    </LinearLayout>
+
+    <!-- Customer Layout -->
+    <LinearLayout
+        android:id="@+id/layoutCustomer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <!-- This section is now handled by the main layout above -->
+    </LinearLayout>
+
+    <!-- Moderator Layout -->
+    <LinearLayout
+        android:id="@+id/layoutModerator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/btnModeratorPanel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Moderator Dashboard"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnModeratorProducts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Approve Products"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnModeratorOrders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Track Orders"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="10dp" />
+
+    </LinearLayout>
+
+    <!-- Admin Layout -->
+    <LinearLayout
+        android:id="@+id/layoutAdmin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/btnAdminPanel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Admin Dashboard"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnManageProducts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Products"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnManageUsers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Users"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnManageModerators"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Moderators"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnManageEmployees"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Employees"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnManagePayments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Payments"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnManageCouriers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Couriers"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnAnnouncements"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Announcements"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="10dp" />
+
+    </LinearLayout>
+
+<!-- Logout Button (Bottom) -->
+<Button
+    android:id="@+id/btnLogoutBottom"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Logout"
+    android:textSize="18sp"
+    android:padding="12dp"
+    android:backgroundTint="@color/surface"
+    android:textColor="@color/primary"
+    android:layout_marginTop="30dp" />
+
+</LinearLayout>

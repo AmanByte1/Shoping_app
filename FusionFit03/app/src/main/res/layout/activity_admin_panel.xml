@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Hero / Stats -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#4CAF50"
+            android:padding="16dp"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Admin Dashboard"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:id="@+id/btnAddProductQuick"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add Product"
+                android:textAllCaps="false"
+                android:layout_marginTop="12dp"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:backgroundTint="#FFFFFF"
+                android:textColor="#4CAF50"/>
+        </LinearLayout>
+
+        <!-- Horizontal quick actions slider -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:overScrollMode="always"
+            android:scrollbars="none">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingLeft="4dp"
+                android:paddingRight="4dp">
+
+                <Button
+                    android:id="@+id/btnQuickProducts"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="6dp"
+                    android:text="Products"
+                    android:textAllCaps="false"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp"
+                    android:backgroundTint="#FFFFFF"
+                    android:textColor="#4CAF50" />
+
+                <Button
+                    android:id="@+id/btnQuickUsers"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="6dp"
+                    android:text="Users"
+                    android:textAllCaps="false"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp"
+                    android:backgroundTint="#FFFFFF"
+                    android:textColor="#4CAF50" />
+
+                <Button
+                    android:id="@+id/btnQuickModerators"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="6dp"
+                    android:text="Moderators"
+                    android:textAllCaps="false"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp"
+                    android:backgroundTint="#FFFFFF"
+                    android:textColor="#4CAF50" />
+
+                <Button
+                    android:id="@+id/btnQuickEmployees"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="6dp"
+                    android:text="Employees"
+                    android:textAllCaps="false"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp"
+                    android:backgroundTint="#FFFFFF"
+                    android:textColor="#4CAF50" />
+
+                <Button
+                    android:id="@+id/btnQuickPayments"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="6dp"
+                    android:text="Payments"
+                    android:textAllCaps="false"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp"
+                    android:backgroundTint="#FFFFFF"
+                    android:textColor="#4CAF50" />
+
+                <Button
+                    android:id="@+id/btnQuickCouriers"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="6dp"
+                    android:text="Couriers"
+                    android:textAllCaps="false"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp"
+                    android:backgroundTint="#FFFFFF"
+                    android:textColor="#4CAF50" />
+
+                <Button
+                    android:id="@+id/btnQuickAnnouncements"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="6dp"
+                    android:text="Announcements"
+                    android:textAllCaps="false"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp"
+                    android:backgroundTint="#FFFFFF"
+                    android:textColor="#4CAF50" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- Grid of actions -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowOrderPreserved="false">
+
+            <Button
+                android:id="@+id/btnManageProducts"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="6dp"
+                android:text="Manage Products"
+                android:textAllCaps="false"
+                android:padding="12dp"
+                android:backgroundTint="#FFFFFF"
+                android:textColor="#4CAF50" />
+
+            <Button
+                android:id="@+id/btnManageUsers"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="6dp"
+                android:text="Manage Users"
+                android:textAllCaps="false"
+                android:padding="12dp"
+                android:backgroundTint="#FFFFFF"
+                android:textColor="#4CAF50" />
+
+            <Button
+                android:id="@+id/btnManageModerators"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="6dp"
+                android:text="Manage Moderators"
+                android:textAllCaps="false"
+                android:padding="12dp"
+                android:backgroundTint="#FFFFFF"
+                android:textColor="#4CAF50" />
+
+            <Button
+                android:id="@+id/btnManageEmployees"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="6dp"
+                android:text="Manage Employees"
+                android:textAllCaps="false"
+                android:padding="12dp"
+                android:backgroundTint="#FFFFFF"
+                android:textColor="#4CAF50" />
+
+            <Button
+                android:id="@+id/btnManagePayments"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="6dp"
+                android:text="Manage Payments"
+                android:textAllCaps="false"
+                android:padding="12dp"
+                android:backgroundTint="#FFFFFF"
+                android:textColor="#4CAF50" />
+
+            <Button
+                android:id="@+id/btnManageCouriers"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="6dp"
+                android:text="Manage Couriers"
+                android:textAllCaps="false"
+                android:padding="12dp"
+                android:backgroundTint="#FFFFFF"
+                android:textColor="#4CAF50" />
+
+            <Button
+                android:id="@+id/btnManageAnnouncements"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="6dp"
+                android:text="Manage Announcements"
+                android:textAllCaps="false"
+                android:padding="12dp"
+                android:backgroundTint="#FFFFFF"
+                android:textColor="#4CAF50" />
+        </GridLayout>
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Home"
+            android:textAllCaps="false"
+            android:layout_marginTop="12dp"
+            android:padding="12dp"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#4CAF50" />
+
+    </LinearLayout>
+</ScrollView>

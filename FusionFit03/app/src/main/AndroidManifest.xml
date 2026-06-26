@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_launcher_background"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FusionFit">
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".MainActivity"/>
+        <activity android:name=".RegisterActivity"/>
+        <activity android:name=".HomeActivity"/>
+        <activity android:name=".AdminPanelActivity"/>
+        <activity android:name=".ProductManagementActivity"/>
+        <activity android:name=".ProductCatalogActivity"/>
+        <activity android:name=".ShoppingCartActivity"/>
+        <activity android:name=".CheckoutActivity"/>
+        <activity android:name=".OrderConfirmationActivity"/>
+        <activity android:name=".OrderHistoryActivity"/>
+        <activity android:name=".ModeratorPanelActivity"/>
+        <activity android:name=".AdminSetupActivity"/>
+        <activity android:name=".ModeratorManagementActivity"/>
+        <activity android:name=".AddEditModeratorActivity"/>
+        <activity android:name=".ProfileActivity"/>
+        <activity android:name=".ProductListActivity"/>
+        <activity android:name=".UsersManagementActivity"/>
+        <activity android:name=".EmployeesManagementActivity"/>
+        <activity android:name=".CouriersManagementActivity"/>
+        <activity android:name=".AnnouncementsManagementActivity"/>
+        <activity android:name=".PaymentsManagementActivity"/>
+    </application>
+
+</manifest>

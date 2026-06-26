@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#4CAF50"
+    android:fillViewport="true">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <!-- Welcome Title -->
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Admin Dashboard"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="20dp"
+        android:gravity="center" />
+
+    <!-- Management Buttons -->
+    <Button
+        android:id="@+id/btnManageProducts"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Products"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#4CAF50"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnManageUsers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Users"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#4CAF50"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnManageModerators"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Moderators"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#4CAF50"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnManageEmployees"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Employees"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#4CAF50"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnManagePayments"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Payments"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#4CAF50"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnManageCouriers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Couriers"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#4CAF50"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnManageAnnouncements"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Announcements"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#4CAF50"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Back Button -->
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back to Home"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#4CAF50" />
+
+</LinearLayout>
+</ScrollView>

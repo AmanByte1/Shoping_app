@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App Palette -->
+    <color name="primary">#6C5CE7</color>
+    <color name="primaryDark">#4B3FC4</color>
+    <color name="secondary">#00C4B3</color>
+    <color name="accent">#FF8A00</color>
+
+    <color name="background">#F7F9FC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="textPrimary">#0F172A</color>
+    <color name="textSecondary">#475569</color>
+</resources>
